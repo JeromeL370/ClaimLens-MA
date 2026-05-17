@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.venv/
+
+outputs/reports/*.md
+outputs/evidence_ledgers/*.json
+outputs/traces/*.json

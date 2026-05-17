@@ -1,0 +1,112 @@
+[
+  {
+    "id": "E1",
+    "title": "LangGraph documentation: durable execution and state",
+    "url": "https://langchain-ai.github.io/langgraph/",
+    "source": "LangGraph official documentation",
+    "source_type": "official",
+    "summary": "LangGraph is described as a framework for building stateful agents with durable execution, persistence, human-in-the-loop control, and long-running workflows.",
+    "keywords": "LangGraph stateful long-running agents workflows durable execution",
+    "direction": "support",
+    "recency": 0.9
+  },
+  {
+    "id": "E2",
+    "title": "LangGraph low-level concepts: state and edges",
+    "url": "https://langchain-ai.github.io/langgraph/concepts/low_level/",
+    "source": "LangGraph official documentation",
+    "source_type": "official",
+    "summary": "The graph abstraction uses shared state, nodes, edges, conditional routing, and cycles to coordinate agent workflows.",
+    "keywords": "LangGraph state nodes edges conditional routing cycles workflow",
+    "direction": "support",
+    "recency": 0.88
+  },
+  {
+    "id": "E3",
+    "title": "Technical docs are primary sources for tool behavior",
+    "url": "https://example.edu/software-documentation-primary-sources",
+    "source": "Software engineering teaching note",
+    "source_type": "academic",
+    "summary": "For technical tools, official documentation is usually the primary source for intended behavior, while encyclopedias can provide helpful but secondary background.",
+    "keywords": "Wikipedia always reliable official documentation technical tools primary source",
+    "direction": "refute",
+    "recency": 0.75
+  },
+  {
+    "id": "E4",
+    "title": "Wikipedia reliability overview",
+    "url": "https://en.wikipedia.org/wiki/Reliability_of_Wikipedia",
+    "source": "Wikipedia",
+    "source_type": "encyclopedia",
+    "summary": "Wikipedia can be useful for general orientation, but reliability varies by article and it is not always preferable to primary or official sources.",
+    "keywords": "Wikipedia reliability not always official documentation technical tools",
+    "direction": "refute",
+    "recency": 0.65
+  },
+  {
+    "id": "E5",
+    "title": "Solar panels need light to generate current",
+    "url": "https://www.energy.gov/eere/solar/how-does-solar-work",
+    "source": "U.S. Department of Energy",
+    "source_type": "official",
+    "summary": "Photovoltaic panels convert sunlight into electrical energy. At night, without sunlight, ordinary solar panels do not generate electricity, although stored energy from batteries may be used.",
+    "keywords": "solar panels generate electricity without sunlight night photovoltaic",
+    "direction": "refute",
+    "recency": 0.85
+  },
+  {
+    "id": "E6",
+    "title": "Photovoltaic effect requires incident light",
+    "url": "https://example.edu/photovoltaic-effect",
+    "source": "Open energy course material",
+    "source_type": "academic",
+    "summary": "The photovoltaic effect produces voltage and current when a material is exposed to light. Nocturnal power supply usually relies on storage rather than panel generation.",
+    "keywords": "photovoltaic effect light night solar panel storage",
+    "direction": "refute",
+    "recency": 0.78
+  },
+  {
+    "id": "E7",
+    "title": "Python applications",
+    "url": "https://www.python.org/about/apps/",
+    "source": "Python official website",
+    "source_type": "official",
+    "summary": "Python is used across web development, scientific and numeric computing, education, software development, and business applications.",
+    "keywords": "Python commonly used data science web development automation applications",
+    "direction": "support",
+    "recency": 0.82
+  },
+  {
+    "id": "E8",
+    "title": "Python for automation and data work",
+    "url": "https://docs.python.org/3/",
+    "source": "Python documentation",
+    "source_type": "official",
+    "summary": "Python's standard library and ecosystem support scripting, automation, data processing, web services, and scientific computing.",
+    "keywords": "Python automation data science web development standard library",
+    "direction": "support",
+    "recency": 0.84
+  },
+  {
+    "id": "E9",
+    "title": "Multi-agent systems and role specialization",
+    "url": "https://example.edu/multi-agent-systems",
+    "source": "AI course material",
+    "source_type": "academic",
+    "summary": "Multi-agent systems are useful when a task benefits from specialized roles, distributed problem solving, negotiation, or conditional coordination between agents.",
+    "keywords": "multi-agent systems specialized roles conditional coordination useful tasks",
+    "direction": "support",
+    "recency": 0.80
+  },
+  {
+    "id": "E10",
+    "title": "Agent coordination patterns",
+    "url": "https://example.com/agent-coordination-patterns",
+    "source": "Technical blog",
+    "source_type": "technical_blog",
+    "summary": "Agentic workflows often split planning, tool use, critique, and synthesis into separate roles when tasks are complex enough to justify coordination overhead.",
+    "keywords": "multi-agent roles planning critique synthesis conditional coordination",
+    "direction": "support",
+    "recency": 0.72
+  }
+]

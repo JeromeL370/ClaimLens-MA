@@ -1,0 +1,14 @@
+langchain
+langchain-openai
+langchain-community
+langgraph
+langchain-tavily
+tavily-python
+duckduckgo-search
+ddgs
+wikipedia
+python-dotenv
+pydantic
+rich
+numexpr
+pytest

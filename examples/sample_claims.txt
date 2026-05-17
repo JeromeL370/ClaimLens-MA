@@ -1,0 +1,5 @@
+LangGraph is designed for stateful, long-running agent workflows.
+Wikipedia is always more reliable than official documentation for technical tools.
+Solar panels can generate electricity without sunlight at night.
+Python is commonly used in data science, web development, and automation.
+Multi-agent systems are useful when tasks require specialized roles and conditional coordination.
